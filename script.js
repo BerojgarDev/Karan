@@ -48,14 +48,14 @@ function showYesScreen() {
 
     askBox.innerHTML = `
     <h1 style="color: #00ff66; text-shadow: 0 0 10px rgba(0,255,102,0.6); font-size: 2rem;">Really 🎉</h1>
-    <p style="font-size: 1.2rem; font-weight: 600;">If forever exists, I hope it's with you. 💍❤️</p>
+    <p style="font-size: 1.2rem; font-weight: 600;">I'm not believing it.</p>
     <p style="font-size: 1.2rem; font-weight: bold; margin-top: 25px; color: #fff;">
-      So... are we officially celebrating this with a coffee date next week? ☕✨
+      Make it more clear for me by texting me on WhatsApp (specify date and place)
     </p>
     <div style="margin-top: 25px; font-size: 1.1rem;">
       <a href="https://wa.me/${encodeURIComponent(WHATSAPP_NUMBER)}" target="_blank" rel="noopener noreferrer"
-         style="color: #ff3366; text-decoration: none; font-weight: bold; text-shadow: 0 0 5px rgba(255,51,102,0.4);">
-        <i class="fab fa-whatsapp" style="margin-right: 5px;"></i>(Let me know on WhatsApp!)
+        style="color: #ff3366; text-decoration: none; font-weight: bold; text-shadow: 0 0 5px rgba(255,51,102,0.4);">
+        <i class="fab fa-whatsapp" style="margin-right: 5px;"></i>(Text me on WhatsApp!)
       </a>
     </div>
   `;
